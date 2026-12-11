@@ -1,0 +1,51 @@
+===================================================
+  DUAL BLUETOOTH AUDIO APP - HOW TO BUILD THE APK
+===================================================
+
+REQUIREMENTS:
+  - Android Studio (download from https://developer.android.com/studio)
+  - Java 17 or higher (included with Android Studio)
+  - Android SDK (installed via Android Studio)
+
+STEPS TO BUILD THE APK:
+-----------------------
+1. Open Android Studio
+2. Click "Open" and select this folder (DualAudioApp)
+3. Wait for Gradle to sync (may take a few minutes first time)
+4. Go to: Build → Build Bundle(s) / APK(s) → Build APK(s)
+5. APK will be at:
+   app/build/outputs/apk/debug/app-debug.apk
+
+TO INSTALL ON YOUR PHONE:
+--------------------------
+Option A - Direct install (Android Studio):
+  Run → Run 'app' (with phone connected via USB)
+
+Option B - Transfer APK:
+  1. Copy app-debug.apk to your phone
+  2. Enable "Install from unknown sources" in Settings
+  3. Open the APK file on your phone
+
+IMPORTANT: Enable these on your Android phone:
+  Settings → Bluetooth → "Media Audio" on for both devices
+  On Samsung: Settings → Connections → Bluetooth → Advanced → Dual Audio → ON
+
+PERMISSIONS REQUIRED (auto-requested by app):
+  - Bluetooth (connect, scan)
+  - Location (required for BT scanning on Android)
+
+HOW TO USE THE APP:
+-------------------
+1. Pair BOTH Bluetooth devices to your phone via Settings first
+2. Open the app
+3. Your paired devices appear in the list automatically
+4. Tap "Connect" on Device 1
+5. Tap "Connect" on Device 2
+6. Tap "▶ Start" to begin streaming audio to both
+7. Play any music/video — both devices will receive audio
+
+NOTES:
+  - Works best on Samsung devices with Dual Audio feature
+  - Also works on Android 10+ phones with Bluetooth 5.0
+  - For AirPods: they work as standard Bluetooth headphones on Android
+===================================================
